@@ -11,7 +11,7 @@ function App() {
   return (
     <div className={darkMode ? "app-dark-mode" : "App"}>
       <div className='dark-mode-toggle'>
-        <button onClick={() => setDarkMode(!darkMode)} style={{display: 'flex', justifyContent: 'end'}}>
+        <button onClick={() => setDarkMode(!darkMode)}>
           {darkMode ? <FaSun style={{ color: "#FFA500", fontSize: "1.5rem" }}/> : <FaMoon />}
         </button>
       </div>

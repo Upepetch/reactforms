@@ -1,6 +1,7 @@
-html, body {
-  height: 100%;
+* {
+  /* height: 100%; */
   margin: 0;
+  padding: 0;
   box-sizing: border-box;
   /* margin: 0; - to reset */
 }
@@ -30,7 +31,7 @@ html, body {
 .dark-mode-toggle > button {
   background: none;
   border: none;
-  font-size: 1.8rem;
+  font-size: 1.2rem;
   cursor: pointer;
   color: inherit;
   transition: transform 0.3s ease; 
@@ -52,8 +53,8 @@ html, body {
   display: flex;
   justify-content: center;
   align-items: center;
-  border-bottom: 1px solid black;
   padding: 10px;
+  border-bottom: 1px solid black;
 }
 
 
@@ -61,20 +62,25 @@ html, body {
   width: 40%;
 }
 
+/* .form-details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+} */
 
 .bottom-line {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 10px;
 }
 
 
 .tag {
   font-size: 14px;
-  background-color: rgb(8, 124, 85);
+  background-color: rgb(8, 124, 116);
   font-weight: 300;
-  padding: 8px 20px;
+  padding: 4px 20px; 
 }
 
 
@@ -136,44 +142,54 @@ html, body {
   font-size: 16px;
   font-weight: 300;
   border: 1px solid #999;
-  width: 135;
+  width: 135px;
   height: 40px;
-  padding: 0 5px;
-
+  padding: 0px 5px;
 }
 
 .submit-data {
   font-size: 16px;
   font-weight: 500;
-  height: 40px;
-  background-color: red;
-  padding: 3px 9px;
+  height: 50px;
+  background-color: brown;
+  color: #fff;
+  padding: 7px 15px;
   border-radius: 5px;
   cursor: pointer;
   margin-left: 15px;
 }
 
-.three-d {
+/* .three-d {
+  display: flex;
   perspective: 1000px;
-}
+} */
+
 .submit-data:hover {
   background-color:  rgb(8, 124, 85);
   border: 2px solid gray;
   transform: scale(1.05);
+}
+
+.submit-data:active {
+border: 2px solid orange;
+ box-shadow: 0 0 6px rgba(40, 167, 69, 0.5);
+
+
 }
 /* Header func styling */
 
 .header-func {
   display: flex;
   justify-content: space-evenly;
-  margin: 40px 0px 0px 0px 0px;
+  margin: 40px 0px 0px 0px;
   padding: 30px 8%;
 }
 
 .column1 {
-  width: 33.3%;
+  width: 33.33%;
   background-color: #f8d7da;
   margin: 40px;
+  border-left: 2px solid green;
 }
 
 footer {
