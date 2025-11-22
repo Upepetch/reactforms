@@ -1,5 +1,5 @@
-* {
-  /* height: 100%; */
+body, html {
+  height: 100%;
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -43,6 +43,7 @@
 }
 
 
+
 .head-top {
   display: grid;
   grid-template-rows: 150px auto;
@@ -62,12 +63,13 @@
   width: 40%;
 }
 
-/* .form-details {
+.form-details {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 10px;
   margin-bottom: 10px;
-} */
+}
 
 .bottom-line {
   display: flex;
@@ -77,10 +79,11 @@
 
 
 .tag {
-  font-size: 14px;
+  font-size: 12px;
   background-color: rgb(8, 124, 116);
   font-weight: 300;
-  padding: 4px 20px; 
+  padding: 4px 10px; 
+  margin-right: 10px;
 }
 
 
@@ -139,16 +142,16 @@
 
 
 .job-status {
-  font-size: 16px;
+  font-size: 12px;
   font-weight: 300;
   border: 1px solid #999;
   width: 135px;
-  height: 40px;
+  height: 20px;
   padding: 0px 5px;
 }
 
 .submit-data {
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 500;
   height: 50px;
   background-color: brown;
@@ -159,10 +162,6 @@
   margin-left: 15px;
 }
 
-/* .three-d {
-  display: flex;
-  perspective: 1000px;
-} */
 
 .submit-data:hover {
   background-color:  rgb(8, 124, 85);
@@ -172,28 +171,43 @@
 
 .submit-data:active {
 border: 2px solid orange;
- box-shadow: 0 0 6px rgba(40, 167, 69, 0.5);
-
+box-shadow: 0 0 6px rgba(40, 167, 69, 0.5);
 
 }
-/* Header func styling */
+ /* Respopnsive styles */
 
-.header-func {
-  display: flex;
-  justify-content: space-evenly;
-  margin: 40px 0px 0px 0px;
-  padding: 30px 8%;
+@media (max-width: 748px) {
+  .form-header > form {
+    width: 80%;
+  }
+  ::placeholder {
+    font-size: 16px;
+  }
 }
 
-.column1 {
-  width: 33.33%;
-  background-color: #f8d7da;
-  margin: 40px;
-  border-left: 2px solid green;
+@media (max-width: 748px) {
+  .form-header > form {
+    width: 100%;
+  }
+  .form-details {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .bottom-line {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .job-status, .submit-data {
+    width: 100%;
+  }
+
 }
+
 
 footer {
   background-color: #222;
+  margin-top: auto;
   color: white;
   text-align: center;
   padding: 10px;

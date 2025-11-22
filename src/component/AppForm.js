@@ -1,5 +1,6 @@
 import React from 'react';
 import './AppForm.css';
+import { FormButton } from './FormButton';
 
 export const AppForm = () => {
   return (
@@ -7,20 +8,19 @@ export const AppForm = () => {
         <form>
             <input type="text" className='bot-in' placeholder='Enter the job' />
 
-           <div className='form-details'>
+            <div className='form-details'>
                 <div className='bottom-line'>
-                    <button className='tag'>Read Emails</button>
-                    <button className='tag'>Web Parsing</button>
-                    <button className='tag'>Send Emails</button>
+                 <FormButton value='Read Emails'/>
+                 <FormButton value='Web Parsing'/>
+                 <FormButton value='Send Emails'/>
+        
                 </div>
-                <div>
                 <select className='job-status'>
                     <option value="start">Start process</option>
                     <option value="running">Run process</option>
                     <option value="stopped">Stop process</option>
                 </select>
                 <button type='submit' className='submit-data'>Add Job</button>
-              </div>
             </div>
         </form>
 

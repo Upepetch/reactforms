@@ -1,97 +1,22 @@
-
-/* .status-completed {
-  color: green;
-}
-
-.status-running {
-  color: orange;
-}
-
-.status-stopped {
-  color: red;
-}
-
-.status-pending {
-  color: blue;
-}
-
-footer {
-  background-color: rgb(231, 224, 233);
-  padding: auto;
-  margin-top: auto;
-  height: 50px;
-  text-align: center;
-} */
-
-/* p {
-  padding: 10px;
-  text-align: center;
-  font-weight: bolder;
-} */
-
-
-/* Job-item Styles */
-/* .job-item {
-  padding: 10px;
-  margin-bottom: 8px;
+.search-bar {
+  width: 100%;
+  padding: 8px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
   border-radius: 4px;
-  font-weight: bold;
-} */
-
-
-/* .job-item.completed {
-  color: green;
+}
+.search-bar:focus {
+outline: none;
+box-shadow: 0 0 5px rgba(red, green, blue, 0.5);
+border: 2px solid rgb(8, 8, 22);
+animation: pulse 0.3s ease;
 }
 
-.job-item.running {
-  color: orange;
+button {
+  padding: 6px 12px;
+  font-weight: 400;
+  border: 1px solid black;
+  margin-left: 3px;
+  border-radius: 4px;
+  cursor: pointer;
 }
-
-.job-item.stopped {
-  color: red;
-}
-
-.job-item.pending {
-  color: blue;
-} */
-
-/* Props children Styles */
-
-/* .status-board {
-  display: flex;
-  justify-content: space-around;
-  padding: 20px;
-  font-family: Arial, Helvetica, sans-serif;
-
-} */
-
-/* Styling for completed status */
-/* .completed {
-  background-color: #d4edda;
-  color: #155724;
-  border: 1px solid #c3e6cb;
-  border-radius: 5px;
-  padding: 20px;
-  text-align: center;
-  width: 30%;
-} */
-/* Styling for In Progress status */
-/* .in-progress {
-  background-color: #fff3cd;
-  color: #856404;
-  border: 1px solid #ffeeba;
-  border-radius: 5px;
-  padding: 20px;
-  text-align: center;
-  width: 30%;
-} */
-/* Styling for Failed status */
-/* .failed {
-  background-color: #f8d7da;
-  color: #721c24;
-  border: 1px solid #f5c6cb;
-  border-radius: 5px;
-  padding: 20px;
-  text-align: center;
-  width: 30%;
-} */
